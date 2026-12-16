@@ -177,7 +177,7 @@ The Power BI report contains three interactive dashboard pages. Each page focuse
 
 **Dashboard Screenshot**
 
-![Overview Dashboard](images/Overview Dashboard.png)
+![Overview Dashboard](<Overview Dashboard.png>)
 
 This page provides a high-level summary of the dataset and overall price patterns.
 
@@ -201,7 +201,7 @@ This page provides a high-level summary of the dataset and overall price pattern
 
 **Dashboard Screenshot**
 
-![Market & Commodity Analysis](market-commodity-analysis.png)
+![Market & Commodity Analysis](<Market & Commodity Analysis.png>)
 
 This page explores market-level price differences, quarterly movements and commodity price comparisons across individual markets.
 
@@ -225,7 +225,7 @@ This page explores market-level price differences, quarterly movements and commo
 
 **Dashboard Screenshot**
 
-![Grade and Price Analysis Dashboard](images/page3-grade-price.png)
+![Grade & Price Analysis](<Grade & Price Analysis.png>)
 
 This page focuses on commodity price ranges, grade-level comparisons and the relationship between Average Modal Price and Average Price Gap.
 
