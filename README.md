@@ -201,7 +201,7 @@ This page provides a high-level summary of the dataset and overall price pattern
 
 **Dashboard Screenshot**
 
-![Market and Commodity Analysis Dashboard](images/Market & Commodity Analysis.png)
+![Market & Commodity Analysis](market-commodity-analysis.png)
 
 This page explores market-level price differences, quarterly movements and commodity price comparisons across individual markets.
 
