@@ -177,7 +177,7 @@ The Power BI report contains three interactive dashboard pages. Each page focuse
 
 **Dashboard Screenshot**
 
-![Overview Dashboard](images\Overview Dashboard.png)
+![Overview Dashboard](images/Overview Dashboard.png)
 
 This page provides a high-level summary of the dataset and overall price patterns.
 
@@ -201,7 +201,7 @@ This page provides a high-level summary of the dataset and overall price pattern
 
 **Dashboard Screenshot**
 
-![Market and Commodity Analysis Dashboard](images/page2-market-commodity.png)
+![Market and Commodity Analysis Dashboard](images/Market & Commodity Analysis.png)
 
 This page explores market-level price differences, quarterly movements and commodity price comparisons across individual markets.
 
