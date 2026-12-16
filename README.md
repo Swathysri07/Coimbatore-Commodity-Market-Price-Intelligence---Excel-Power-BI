@@ -177,7 +177,7 @@ The Power BI report contains three interactive dashboard pages. Each page focuse
 
 **Dashboard Screenshot**
 
-![Overview Dashboard](Overview Dashboard.png)
+![Overview Dashboard](images\Overview Dashboard.png)
 
 This page provides a high-level summary of the dataset and overall price patterns.
 
