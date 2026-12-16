@@ -302,32 +302,6 @@ The three dashboard pages provide different perspectives: an overall market over
 
 The final report helps users explore price patterns, compare market-level differences and identify commodities with relatively higher or lower average price levels.
 
-## 13. Project Files
-
-The GitHub repository is organised as follows:
-
-```text
-Coimbatore-Commodity-Price-Analysis/
-│
-├── README.md
-│
-├── PowerBI/
-│   └── Coimbatore_Commodity_Price_Analysis.pbix
-│
-├── Dataset/
-│   └── README.md
-│
-└── images/
-    ├── page1-overview.png
-    ├── page2-market-commodity.png
-    ├── page3-grade-price.png
-    ├── data-model.png
-    └── data-cleaning.png
-```
-
-*The dataset folder can contain source information or a download note if the original CSV is not included in the repository.*
-
----
 
 **Tools Used:** Microsoft Excel | Power Query | Microsoft Power BI | DAX | GitHub
 
